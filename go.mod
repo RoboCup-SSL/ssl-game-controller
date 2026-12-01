@@ -1,6 +1,6 @@
 module github.com/RoboCup-SSL/ssl-game-controller
 
-go 1.25.0
+go 1.26.0
 
 require (
 	github.com/RoboCup-SSL/ssl-go-tools v1.12.0
@@ -8,12 +8,12 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/gorilla/websocket v1.5.3
 	github.com/pkg/errors v0.9.1
-	golang.org/x/net v0.57.0
+	golang.org/x/net v0.63.0
 	google.golang.org/protobuf v1.36.12
 	gopkg.in/yaml.v3 v3.0.1
 )
 
 require (
 	github.com/libp2p/go-reuseport v0.4.0 // indirect
-	golang.org/x/sys v0.47.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
 )
